@@ -3,7 +3,6 @@
 .line {
   stroke-dasharray: 1;
   stroke-dashoffset: 1;
-  filter: drop-shadow(0 0 4px currentColor);
 }
 .node { opacity: 0; cursor: pointer; outline: none; }
 .node:focus-visible circle:nth-last-child(1) { stroke-width: 4; }

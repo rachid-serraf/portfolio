@@ -1,44 +1,58 @@
-<!-- Experience -->
-<section class="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-[var(--border-inset)]"
-  data-purpose="experience-timeline" id="experience">
-  <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
-    <div class="lg:col-span-4">
-      <div class="text-cyber-orange font-mono text-xs font-bold uppercase tracking-widest mb-2">// TRACK RECORD
+<section id="experience" aria-label="Track record" class="max-w-6xl mx-auto px-4 md:px-8 pb-16">
+  <div class="mb-10">
+    <p class="text-[10px] uppercase tracking-widest text-muted-ink">// Track record</p>
+    <h2 class="font-display text-2xl md:text-4xl uppercase leading-tight">Learning by building, now in a real software factory.</h2>
+  </div>
+
+  <div class="relative">
+    <article class="bg-char text-white p-6 md:p-8 rounded-sm shadow-xl flex flex-col gap-6">
+      <header class="flex flex-wrap items-center justify-between gap-4 pb-4 border-b border-outline">
+        <div>
+          <p class="text-[10px] uppercase text-line">HPS (Hightech Payment Systems)</p>
+          <h3 class="text-lg font-semibold uppercase">Boarding Pass</h3>
+        </div>
+        <span class="text-[9px] text-line tabular-nums">RS-2026-CASABLANCA</span>
+      </header>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+        <div>
+          <span class="text-[9px] uppercase text-line">Origin</span>
+          <p class="font-display text-xl">Z01 · OUJDA</p>
+        </div>
+        <div>
+          <span class="text-[9px] uppercase text-line">Destination</span>
+          <p class="font-display text-xl text-lime">HPS · CASABLANCA</p>
+        </div>
       </div>
-      <h2 class="text-3xl font-tech font-bold uppercase text-[var(--text-primary)] tracking-tight leading-tight mb-4">Learning by
-        building, now in a real software factory.</h2>
-      <p class="text-[var(--text-tertiary)] font-mono text-xs leading-relaxed">Project-based training through peer learning at
-        Zone01, followed by an internship in a payments software factory.</p>
-    </div>
-    <div class="lg:col-span-8 space-y-6">
-      <article
-        class="bg-[var(--bg-surface)] border border-[var(--border)]/80 rounded-3xl p-6 sm:p-7 relative transition hover:border-cyber-orange">
-        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
-          <span
-            class="text-xs font-mono px-2.5 py-1 rounded bg-cyber-orange text-noir-950 font-bold uppercase tracking-wider">INTERN
-            // ACQUIRER TEAM</span>
-          <span class="font-mono text-xs text-[var(--text-muted)]">2-MONTH INTERNSHIP</span>
-        </div>
-        <h3 class="text-xl font-tech font-bold text-[var(--text-primary)] uppercase tracking-tight">HPS (Hightech Payment Systems)
-          · Casablanca</h3>
-        <p class="text-[var(--text-muted)] font-mono text-xs mt-1 mb-4">Software Factory · Electronic Payment Systems</p>
-        <p class="text-[var(--text-secondary)] text-sm leading-relaxed font-sans">Internship in the Acquirer team of HPS's software
-          factory in Casablanca, working alongside engineers on a payments platform.</p>
-      </article>
-      <article
-        class="bg-[var(--bg-surface)] border border-[var(--border)]/80 rounded-3xl p-6 sm:p-7 relative transition hover:border-cyber-cyan">
-        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
-          <span
-            class="text-xs font-mono px-2.5 py-1 rounded bg-cyber-cyan text-noir-950 font-bold uppercase tracking-wider">STUDENT
-            DEVELOPER</span>
-          <span class="font-mono text-xs text-[var(--text-muted)] font-bold">SINCE APR 2024 · ACTIVE</span>
-        </div>
-        <h3 class="text-xl font-tech font-bold text-[var(--text-primary)] uppercase tracking-tight">Zone01 Oujda</h3>
-        <p class="text-[var(--text-muted)] font-mono text-xs mt-1 mb-4">Peer-to-Peer, Project-Based Engineering Curriculum</p>
-        <p class="text-[var(--text-secondary)] text-sm leading-relaxed font-sans">Peer-to-peer learning with no teachers or
-          classes. Built projects in Rust, Java and JavaScript, from a Unix shell to a microservices e-commerce
-          platform.</p>
-      </article>
+      <p class="text-xs leading-relaxed text-line max-w-2xl">
+        Internship in the Acquirer team of HPS's software factory, working alongside engineers on a payments platform:
+        migrating PL/SQL stored procedures to Spring Boot microservices.
+      </p>
+      <footer class="grid grid-cols-2 sm:grid-cols-3 gap-4 pt-4 border-t border-outline text-xs">
+        <div><span class="block text-[9px] uppercase text-line">Role</span>Acquirer Team Intern</div>
+        <div><span class="block text-[9px] uppercase text-line">Duration</span>2 Months</div>
+        <div class="col-span-2 sm:col-span-1"><span class="block text-[9px] uppercase text-line">Domain</span>Electronic Payments</div>
+      </footer>
+    </article>
+
+    <div class="mt-4 md:mt-0 md:absolute md:-bottom-6 md:right-8 bg-sage p-4 rounded-sm shadow-lg w-full md:w-72 flex items-center gap-4">
+      <span class="w-4 h-4 rounded-full bg-paper shrink-0" aria-hidden="true"></span>
+      <div>
+        <span class="block text-[9px] uppercase">Stack.json // Core</span>
+        <p class="text-sm font-semibold uppercase">Java · Spring Boot · Rust · Go</p>
+      </div>
     </div>
   </div>
+
+  <article class="mt-16 bg-white border border-line shadow-md p-6 md:p-8 max-w-3xl">
+    <div class="flex flex-wrap items-center justify-between gap-2 mb-3 text-[10px] uppercase">
+      <span class="px-2 py-1 bg-lime font-semibold">Student developer</span>
+      <span class="text-muted-ink font-semibold">Since Apr 2024 · Active</span>
+    </div>
+    <h3 class="font-semibold uppercase text-lg">Zone01 Oujda</h3>
+    <p class="text-[11px] text-muted-ink mb-3">Peer-to-peer, project-based engineering curriculum</p>
+    <p class="text-xs leading-relaxed">
+      Peer-to-peer learning with no teachers or classes. Built projects in Rust, Java and JavaScript, from a Unix shell
+      to a microservices e-commerce platform.
+    </p>
+  </article>
 </section>

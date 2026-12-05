@@ -54,9 +54,9 @@ const MILESTONES: Milestone[] = [
 const LEARNING = ['Angular signals and SSR', 'Kafka event flows', 'CI/CD pipelines', 'Spring Boot microservices', 'Nginx and Cloudflare'];
 
 const TRACKS: TrackDef[] = [
-  { id: 'frontend', label: 'Frontend', color: 'text-cyber-sage' },
-  { id: 'backend', label: 'Backend', color: 'text-cyber-orange' },
-  { id: 'devops', label: 'DevOps', color: 'text-cyber-cyan' },
+  { id: 'frontend', label: 'Frontend', color: 'text-sage' },
+  { id: 'backend', label: 'Backend', color: 'text-ink' },
+  { id: 'devops', label: 'DevOps', color: 'text-clay' },
 ];
 
 const W = 1000;
