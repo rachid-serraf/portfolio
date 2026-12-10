@@ -2,7 +2,7 @@
   "name": "portfolio",
   "compatibility_date": "2026-12-10",
   "assets": {
-    "directory": "./dist",
+    "directory": "./dist/portfolio/browser",
     "not_found_handling": "single-page-application"
   }
 }
